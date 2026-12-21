@@ -1,0 +1,19 @@
+task,state,change,off_steps,on_steps,desc
+0,25,gain,520,288,put both the alphabet soup and the tomato sauce in the basket
+0,41,loss,449,520,put both the alphabet soup and the tomato sauce in the basket
+1,23,gain,520,415,put both the cream cheese box and the butter in the basket
+1,24,loss,261,520,put both the cream cheese box and the butter in the basket
+2,29,gain,520,518,turn on the stove and put the moka pot on it
+2,23,loss,332,520,turn on the stove and put the moka pot on it
+3,36,gain,520,234,put the black bowl in the bottom drawer of the cabinet and close it
+3,2,loss,373,520,put the black bowl in the bottom drawer of the cabinet and close it
+3,27,loss,254,520,put the black bowl in the bottom drawer of the cabinet and close it
+5,33,gain,520,204,pick up the book and place it in the back compartment of the caddy
+6,16,gain,520,429,put the white mug on the plate and put the chocolate pudding to the right of the plate
+6,18,gain,520,221,put the white mug on the plate and put the chocolate pudding to the right of the plate
+6,43,gain,520,321,put the white mug on the plate and put the chocolate pudding to the right of the plate
+7,44,loss,303,520,put both the alphabet soup and the cream cheese box in the basket
+8,0,gain,520,478,put both moka pots on the stove
+8,33,loss,402,520,put both moka pots on the stove
+9,23,loss,252,520,put the yellow and white mug in the microwave and close it
+9,26,loss,305,520,put the yellow and white mug in the microwave and close it
