@@ -1,0 +1,20 @@
+{
+  "pairs": 50,
+  "both_ok": 31,
+  "both_fail": 5,
+  "gain": 10,
+  "loss": 4,
+  "delta_pp": 12.0,
+  "exact_p": 0.1795654296875,
+  "speedup": 1.0599572908160801,
+  "latency_reduction_pct": 5.656576103167133,
+  "delta_pp_ci95": [
+    0.0,
+    24.0
+  ],
+  "speedup_ci95": [
+    1.0588021173736395,
+    1.0611143946028891
+  ],
+  "bootstrap": "paired within task, seed 7, 4000 draws"
+}

@@ -1,0 +1,95 @@
+{
+  "plan": [
+    [
+      20,
+      9,
+      25,
+      41,
+      3
+    ],
+    [
+      14,
+      23,
+      24,
+      8,
+      12
+    ],
+    [
+      29,
+      39,
+      23,
+      17,
+      8
+    ],
+    [
+      36,
+      2,
+      27,
+      30,
+      0
+    ],
+    [
+      28,
+      35,
+      49,
+      29,
+      32
+    ],
+    [
+      30,
+      17,
+      42,
+      33,
+      22
+    ],
+    [
+      16,
+      18,
+      43,
+      11,
+      41
+    ],
+    [
+      6,
+      39,
+      44,
+      48,
+      41
+    ],
+    [
+      13,
+      0,
+      33,
+      47,
+      2
+    ],
+    [
+      23,
+      30,
+      18,
+      26,
+      14
+    ]
+  ],
+  "suite": "libero_goal",
+  "gpu": "NVIDIA A10",
+  "torch": "2.2.0+cu121",
+  "cuda": "12.1",
+  "dtype": "bf16",
+  "cap": 300,
+  "seed": 7,
+  "wait": 10,
+  "env_seed": 0,
+  "weights": {
+    "model-00001-of-00004.safetensors": 4925122448,
+    "model-00002-of-00004.safetensors": 4947392496,
+    "model-00003-of-00004.safetensors": 4947417456,
+    "model-00004-of-00004.safetensors": 262668432
+  },
+  "repos": "vla-cache a4909880573868dee2769343d52e793c0341678b\nLIBERO 8f1084e3132a39270c3a13ebe37270a43ece2a01\ntransformers-cache 2302fce58afa3a4f8461625b1394f9e9c8a7f1ea\ndlimp_openvla 040105d256bd28866cc6620621a3d5f7b6b91b46\n",
+  "runner": "6b71be4f5221e8ef47d12342f08e7a8332313a212067a53289feae6e3efcd077",
+  "loader": "5e8c657db3e0f846f74197b7e1ed5b4c0ef1415e52af4a77d8ec7d1aa42327db",
+  "llama": "8ba89a545ade3f3ee3176fea6c68f61ba36fcf988b1a4b3dadd570fc011c3547",
+  "api": "060f4bc360026755706b4cff391c5b7ac1ada784b31806af386a004d295aba27",
+  "config": "06135f79f1010f85837ec4b8373bdda3a9387ab4937bc959e91a0ef4208ed237"
+}

@@ -1,0 +1,15 @@
+task,state,change,off_steps,on_steps,desc
+0,20,gain,300,131,open the middle drawer of the cabinet
+0,9,gain,300,131,open the middle drawer of the cabinet
+0,25,loss,153,300,open the middle drawer of the cabinet
+0,3,loss,135,300,open the middle drawer of the cabinet
+1,14,gain,300,97,put the bowl on the stove
+1,24,gain,300,97,put the bowl on the stove
+2,8,loss,131,300,put the wine bottle on top of the cabinet
+3,0,loss,176,300,open the top drawer and put the bowl inside
+5,33,gain,300,162,push the plate to the front of the stove
+6,43,gain,300,95,put the cream cheese in the bowl
+6,11,gain,300,219,put the cream cheese in the bowl
+9,23,gain,300,263,put the wine bottle on the rack
+9,18,gain,300,128,put the wine bottle on the rack
+9,14,gain,300,214,put the wine bottle on the rack

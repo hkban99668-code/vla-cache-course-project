@@ -12,7 +12,7 @@
 | 日期 | 进度 | 待验证 |
 | --- | --- | --- |
 | 2026-12-17 | 确定实验方向，整理论文、权重和官方评估入口。 | 确认 Linux + NVIDIA GPU 环境，下载权重，跑通缓存开关两组试验。 |
-| 2026-12-21 | 已核验 Spatial 全量 500 对和 Object 抽样 50 对，开放逐步轨迹。 | Goal、Long 另行核验。 |
+| 2026-12-21 | 已核验 Spatial 全量 500 对、Object 和 Goal 各抽样 50 对，开放逐步轨迹。 | Long 另行核验。 |
 
 ## 缓存开关配对实验
 
@@ -22,14 +22,16 @@
 |---|---|---|---|---|---|
 | [Spatial](results/full_a10_bf16_spatial) | 10 任务 × 50 对 | 428/500 → 431/500（85.6% → 86.2%） | +0.6 [−3.0, +4.0] | 353.40 → 332.76 ms | 1.0620× [1.0616, 1.0624] |
 | [Object](results/sample_a10_bf16_object) | 10 任务 × 5 对 | 40/50 → 39/50（80% → 78%） | −2.0 [−10.05, +8.0] | 354.59 → 334.78 ms | 1.0592× [1.0579, 1.0604] |
+| [Goal](results/sample_a10_bf16_goal) | 10 任务 × 5 对 | 35/50 → 41/50（70% → 82%） | +12.0 [0.0, +24.0] | 355.38 → 335.28 ms | 1.0600× [1.0588, 1.0611] |
 
-Spatial 有 42 对仅开启缓存成功、39 对仅关闭缓存成功。Object 分别有 3 对和 4 对。双侧精确 McNemar 检验的 p 值分别为 0.8243 和 1.0000。两组结果都显示平均预测时延下降。成功率差的区间均包含零，不能据此断言成功率改善或等效。区间使用各任务内成对重采样 4,000 次，种子为 7，未计入不同机器、开机批次和随机种子带来的系统差异。Object 每个任务仅 5 对，结果用于探索。
+Spatial 有 42 对仅开启缓存成功、39 对仅关闭缓存成功。Object 分别有 3 对和 4 对，Goal 分别有 10 对和 4 对。双侧精确 McNemar 检验的 p 值依次为 0.8243、1.0000、0.1796。三个套件的平均预测时延均下降。成功率差的区间均包含零，不能据此断言成功率改善或等效。区间使用各任务内成对重采样 4,000 次，种子为 7，未计入不同机器、开机批次和随机种子带来的系统差异。Object 和 Goal 每个任务仅 5 对，结果用于探索。
 
 ### 从成败差异定位轨迹
 
 - Spatial 的 [discordant.csv](results/full_a10_bf16_spatial/discordant.csv) 列出 81 对成败不同的初始状态。[paired_episodes.csv](results/full_a10_bf16_spatial/paired_episodes.csv) 含全部 1,000 行回合记录。[episodes.zip](results/full_a10_bf16_spatial/episodes.zip) 内有 1,000 份原始 JSON。[full_eval.py](results/full_a10_bf16_spatial/full_eval.py) 为本次评测脚本快照。
 - 例如任务 0、状态 16 的基线用 83 步成功，开启缓存后 220 步超时。解压后对比 `t00_s16_off.json` 与 `t00_s16_on.json` 的 `rows`，可检查首次动作分歧。每步包含原始动作 `action`、执行指令 `cmd`、末端位置 `pos`、各层输入长度 `lengths`、预测时延 `ms` 和预填充时延 `prefill`。闭环中观测会随动作改变，后续差异不能直接归因于缓存。
-- [Object 数据](results/sample_a10_bf16_object) 采用相同文件结构，评测脚本为 `sample_eval.py`。各套件的 `run.json` 记录环境、源码版本及脚本哈希。`summary.csv` 给出分任务统计，`effects.json` 给出配对结果。
+- [Object 数据](results/sample_a10_bf16_object) 和 [Goal 数据](results/sample_a10_bf16_goal) 采用相同文件结构，评测脚本为 `sample_eval.py`。各套件的 `run.json` 记录环境、源码版本及脚本哈希。`summary.csv` 给出分任务统计，`effects.json` 给出配对结果。
+- Goal 的[成败差异表](results/sample_a10_bf16_goal/discordant.csv)中，任务 9（把酒瓶放到架上）有 3 对仅缓存成功，占全套净增 6 次成功的一半。任务 0（打开中间抽屉）的成功次数不变，但有 2 对仅缓存成功、2 对仅基线成功。可据此选择轨迹分析动作分歧，另用未参与选例的状态验证假设。
 
 ### 离线核验
 
