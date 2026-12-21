@@ -1,0 +1,82 @@
+task,state,change,off_steps,on_steps,desc
+0,16,loss,83,220,pick up the black bowl between the plate and the ramekin and place it on the plate
+0,24,gain,220,96,pick up the black bowl between the plate and the ramekin and place it on the plate
+0,36,loss,90,220,pick up the black bowl between the plate and the ramekin and place it on the plate
+0,46,loss,88,220,pick up the black bowl between the plate and the ramekin and place it on the plate
+0,47,loss,83,220,pick up the black bowl between the plate and the ramekin and place it on the plate
+1,19,gain,220,113,pick up the black bowl next to the ramekin and place it on the plate
+1,23,gain,220,113,pick up the black bowl next to the ramekin and place it on the plate
+1,25,loss,100,220,pick up the black bowl next to the ramekin and place it on the plate
+1,35,loss,115,220,pick up the black bowl next to the ramekin and place it on the plate
+1,36,loss,124,220,pick up the black bowl next to the ramekin and place it on the plate
+1,37,loss,131,220,pick up the black bowl next to the ramekin and place it on the plate
+1,47,loss,215,220,pick up the black bowl next to the ramekin and place it on the plate
+2,0,gain,220,193,pick up the black bowl from table center and place it on the plate
+2,5,loss,125,220,pick up the black bowl from table center and place it on the plate
+2,8,gain,220,125,pick up the black bowl from table center and place it on the plate
+2,11,loss,205,220,pick up the black bowl from table center and place it on the plate
+2,15,gain,220,94,pick up the black bowl from table center and place it on the plate
+2,19,gain,220,98,pick up the black bowl from table center and place it on the plate
+2,40,loss,124,220,pick up the black bowl from table center and place it on the plate
+3,5,loss,87,220,pick up the black bowl on the cookie box and place it on the plate
+3,19,gain,220,92,pick up the black bowl on the cookie box and place it on the plate
+3,27,gain,220,98,pick up the black bowl on the cookie box and place it on the plate
+3,39,loss,83,220,pick up the black bowl on the cookie box and place it on the plate
+3,46,gain,220,86,pick up the black bowl on the cookie box and place it on the plate
+3,49,loss,87,220,pick up the black bowl on the cookie box and place it on the plate
+4,5,loss,132,220,pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate
+4,9,gain,220,134,pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate
+4,35,gain,220,138,pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate
+4,38,gain,220,136,pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate
+4,47,loss,132,220,pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate
+5,4,gain,220,93,pick up the black bowl on the ramekin and place it on the plate
+5,8,loss,102,220,pick up the black bowl on the ramekin and place it on the plate
+5,20,gain,220,117,pick up the black bowl on the ramekin and place it on the plate
+5,22,gain,220,123,pick up the black bowl on the ramekin and place it on the plate
+5,30,loss,92,220,pick up the black bowl on the ramekin and place it on the plate
+6,9,gain,220,105,pick up the black bowl next to the cookie box and place it on the plate
+6,25,loss,134,220,pick up the black bowl next to the cookie box and place it on the plate
+6,34,gain,220,105,pick up the black bowl next to the cookie box and place it on the plate
+7,0,gain,220,112,pick up the black bowl on the stove and place it on the plate
+7,1,gain,220,142,pick up the black bowl on the stove and place it on the plate
+7,2,loss,130,220,pick up the black bowl on the stove and place it on the plate
+7,17,gain,220,138,pick up the black bowl on the stove and place it on the plate
+7,23,loss,138,220,pick up the black bowl on the stove and place it on the plate
+7,31,gain,220,118,pick up the black bowl on the stove and place it on the plate
+7,35,loss,127,220,pick up the black bowl on the stove and place it on the plate
+7,40,loss,163,220,pick up the black bowl on the stove and place it on the plate
+7,41,loss,132,220,pick up the black bowl on the stove and place it on the plate
+7,45,gain,220,149,pick up the black bowl on the stove and place it on the plate
+7,46,loss,135,220,pick up the black bowl on the stove and place it on the plate
+7,48,loss,116,220,pick up the black bowl on the stove and place it on the plate
+8,1,gain,220,112,pick up the black bowl next to the plate and place it on the plate
+8,3,loss,104,220,pick up the black bowl next to the plate and place it on the plate
+8,4,gain,220,109,pick up the black bowl next to the plate and place it on the plate
+8,8,gain,220,126,pick up the black bowl next to the plate and place it on the plate
+8,11,loss,113,220,pick up the black bowl next to the plate and place it on the plate
+8,15,gain,220,95,pick up the black bowl next to the plate and place it on the plate
+8,20,loss,94,220,pick up the black bowl next to the plate and place it on the plate
+8,21,loss,100,220,pick up the black bowl next to the plate and place it on the plate
+8,23,gain,220,89,pick up the black bowl next to the plate and place it on the plate
+8,25,gain,220,93,pick up the black bowl next to the plate and place it on the plate
+8,28,gain,220,92,pick up the black bowl next to the plate and place it on the plate
+8,29,loss,212,220,pick up the black bowl next to the plate and place it on the plate
+8,39,gain,220,118,pick up the black bowl next to the plate and place it on the plate
+8,41,gain,220,88,pick up the black bowl next to the plate and place it on the plate
+8,44,gain,220,101,pick up the black bowl next to the plate and place it on the plate
+8,46,gain,220,124,pick up the black bowl next to the plate and place it on the plate
+9,1,gain,220,154,pick up the black bowl on the wooden cabinet and place it on the plate
+9,4,loss,130,220,pick up the black bowl on the wooden cabinet and place it on the plate
+9,5,loss,122,220,pick up the black bowl on the wooden cabinet and place it on the plate
+9,7,loss,145,220,pick up the black bowl on the wooden cabinet and place it on the plate
+9,9,gain,220,138,pick up the black bowl on the wooden cabinet and place it on the plate
+9,14,gain,220,108,pick up the black bowl on the wooden cabinet and place it on the plate
+9,16,gain,220,114,pick up the black bowl on the wooden cabinet and place it on the plate
+9,24,loss,138,220,pick up the black bowl on the wooden cabinet and place it on the plate
+9,26,loss,110,220,pick up the black bowl on the wooden cabinet and place it on the plate
+9,28,gain,220,139,pick up the black bowl on the wooden cabinet and place it on the plate
+9,32,gain,220,130,pick up the black bowl on the wooden cabinet and place it on the plate
+9,37,loss,132,220,pick up the black bowl on the wooden cabinet and place it on the plate
+9,41,loss,136,220,pick up the black bowl on the wooden cabinet and place it on the plate
+9,47,gain,220,117,pick up the black bowl on the wooden cabinet and place it on the plate
+9,49,gain,220,138,pick up the black bowl on the wooden cabinet and place it on the plate

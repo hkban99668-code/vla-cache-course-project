@@ -1,0 +1,8 @@
+task,state,change,off_steps,on_steps,desc
+1,14,loss,162,280,pick up the cream cheese and place it in the basket
+1,8,gain,280,188,pick up the cream cheese and place it in the basket
+2,23,loss,108,280,pick up the salad dressing and place it in the basket
+4,29,gain,280,210,pick up the ketchup and place it in the basket
+5,33,loss,169,280,pick up the tomato sauce and place it in the basket
+5,22,loss,146,280,pick up the tomato sauce and place it in the basket
+8,33,gain,280,255,pick up the chocolate pudding and place it in the basket
