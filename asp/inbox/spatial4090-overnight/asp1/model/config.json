@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "source": "real",
+  "model": true,
+  "seed": 7,
+  "train_suites": [
+    "libero_spatial"
+  ],
+  "dim": 6,
+  "sha256": "d1d429f2b4f4579064ff1f43a0205ae70b583547ca807657ab44c38b2d302afe",
+  "protocol": {
+    "precision": "bf16",
+    "feature_version": "spatial4090-pilot257"
+  },
+  "train_frames": 2249,
+  "validation_frames": 776,
+  "train_episodes": 240,
+  "train_valid_rows": 35984,
+  "features": [
+    "similarity",
+    "attention",
+    "cache_age",
+    "feature_drift",
+    "motion_magnitude",
+    "gripper_state"
+  ],
+  "mean": [
+    0.9965081183910565,
+    0.0008797233143789997,
+    8.99386011838595,
+    0.0034918880848758163,
+    0.6593857805928255,
+    -0.21654068474877725
+  ],
+  "std": [
+    0.0101301049802616,
+    0.0008076569180063426,
+    14.165845874353984,
+    0.010130102774924748,
+    0.3429229163292824,
+    0.9762735947714557
+  ],
+  "rule": {
+    "age_p95": 35.5625,
+    "drift_p95": 0.024196463637053963
+  },
+  "scales": [
+    0.4433838091385869,
+    0.1279689164229613
+  ],
+  "zero_components": [],
+  "best_epoch": 33,
+  "validation_mse": 0.2113039791584015
+}
