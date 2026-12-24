@@ -21,6 +21,9 @@ libero_spatial,0,18,train,8
 libero_spatial,0,19,train,8
 libero_spatial,0,20,train,8
 libero_spatial,0,21,train,7
+libero_spatial,0,22,train,8
+libero_spatial,0,23,train,7
+libero_spatial,0,24,train,8
 libero_spatial,1,0,train,9
 libero_spatial,1,1,train,9
 libero_spatial,1,2,train,10
@@ -44,6 +47,9 @@ libero_spatial,1,19,train,9
 libero_spatial,1,20,train,10
 libero_spatial,1,21,train,9
 libero_spatial,1,22,train,9
+libero_spatial,1,23,train,13
+libero_spatial,1,24,train,10
+libero_spatial,1,25,train,9
 libero_spatial,2,0,train,13
 libero_spatial,2,1,train,9
 libero_spatial,2,2,train,8
@@ -66,6 +72,9 @@ libero_spatial,2,18,train,9
 libero_spatial,2,19,train,13
 libero_spatial,2,20,train,10
 libero_spatial,2,21,train,13
+libero_spatial,2,22,train,8
+libero_spatial,2,23,train,13
+libero_spatial,2,24,train,9
 libero_spatial,3,0,train,7
 libero_spatial,3,1,train,8
 libero_spatial,3,2,train,8
@@ -88,6 +97,9 @@ libero_spatial,3,18,train,8
 libero_spatial,3,19,train,8
 libero_spatial,3,20,train,8
 libero_spatial,3,21,train,8
+libero_spatial,3,22,train,8
+libero_spatial,3,23,train,8
+libero_spatial,3,24,train,8
 libero_spatial,4,0,train,13
 libero_spatial,4,1,train,13
 libero_spatial,4,2,train,13
@@ -109,6 +121,10 @@ libero_spatial,4,17,train,13
 libero_spatial,4,18,train,10
 libero_spatial,4,19,train,9
 libero_spatial,4,20,train,13
+libero_spatial,4,21,train,10
+libero_spatial,4,22,train,10
+libero_spatial,4,23,train,10
+libero_spatial,4,24,train,9
 libero_spatial,5,0,train,9
 libero_spatial,5,1,train,8
 libero_spatial,5,2,train,8
@@ -131,6 +147,9 @@ libero_spatial,5,18,train,9
 libero_spatial,5,19,train,9
 libero_spatial,5,20,train,9
 libero_spatial,5,21,train,9
+libero_spatial,5,22,train,13
+libero_spatial,5,23,train,8
+libero_spatial,5,24,train,9
 libero_spatial,6,0,train,9
 libero_spatial,6,1,train,9
 libero_spatial,6,2,train,9
@@ -152,6 +171,9 @@ libero_spatial,6,17,train,9
 libero_spatial,6,18,train,9
 libero_spatial,6,19,train,9
 libero_spatial,6,20,train,9
+libero_spatial,6,21,train,10
+libero_spatial,6,22,train,8
+libero_spatial,6,23,train,9
 libero_spatial,7,0,train,13
 libero_spatial,7,1,train,13
 libero_spatial,7,2,train,10
@@ -174,6 +196,9 @@ libero_spatial,7,18,train,9
 libero_spatial,7,19,train,9
 libero_spatial,7,20,train,10
 libero_spatial,7,21,train,10
+libero_spatial,7,22,train,11
+libero_spatial,7,23,train,9
+libero_spatial,7,24,train,9
 libero_spatial,0,30,validation,7
 libero_spatial,0,31,validation,8
 libero_spatial,0,32,validation,8
