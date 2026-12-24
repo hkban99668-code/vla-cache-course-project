@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "source": "mock",
+  "model": false,
+  "dim": 6,
+  "protocol": {
+    "precision": "synthetic",
+    "feature_version": "demo-v1"
+  },
+  "sha256": "91eddb1cf3e6bca9df04e2f6eaa04261dd7925ea35261d975d91772707b770e8",
+  "train_suites": [
+    "libero_spatial"
+  ],
+  "train_frames": 12,
+  "train_episodes": 4,
+  "train_rows": 180,
+  "features": [
+    "similarity",
+    "attention",
+    "cache_age",
+    "feature_drift",
+    "motion_magnitude",
+    "gripper_state"
+  ],
+  "mean": [
+    0.5529680011413818,
+    0.502166372921957,
+    3.911111111111111,
+    0.4925933969134169,
+    0.3551693886070735,
+    -0.3111111111111111
+  ],
+  "std": [
+    0.2725429837291095,
+    0.29547091169921896,
+    2.4204886763004647,
+    0.2904547192889086,
+    0.24448827843222942,
+    0.9503735457930256
+  ],
+  "rule": {
+    "age_p95": 8.0,
+    "drift_p95": 0.962164991601579
+  },
+  "scales": [
+    0.03190611852635283,
+    0.029628280410006973
+  ],
+  "zero_components": []
+}

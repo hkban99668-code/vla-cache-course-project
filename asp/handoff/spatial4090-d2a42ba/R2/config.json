@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "source": "real",
+  "model": false,
+  "dim": 6,
+  "protocol": {
+    "precision": "unknown",
+    "feature_version": "spatial4090-pilot257"
+  },
+  "sha256": "7f075b5b73b4e4f4509ebf3c85b0731b86706acc7fb7bd6d26f2d5799ff1f406",
+  "train_suites": [
+    "libero_spatial"
+  ],
+  "train_frames": 281,
+  "train_episodes": 29,
+  "train_rows": 4496,
+  "clipped_negative_drift": 1539,
+  "gripper_flips": 34,
+  "input_sha256": {
+    "train_s00.csv": "50a7be73c10eb8c7fc95852dea3856b88ad5bb2b95a9d4b1c99cddba786d4a1e",
+    "train_s01.csv": "0dd73235107f36259eccd175de3bb69ab9fe72f8df48f4210c7046614890b7e3",
+    "train_s02.csv": "47b56833a0154ba6ab1f7f08320b48e9b8c1254107e8f464ce230ae69c0b67f2",
+    "train_s03.csv": "2177e32f6ff11f2b0a0bcebc42377eaa05a0401b05f5f033c80ab0244cab96a8",
+    "split.csv": "2ed07aeb1a41232cafb43f008cb7e478786d46207ae521c0e74f0976af7e96a2",
+    "manifest.json": "8c1d945787a167413033e513d39b1551cc64ef348ffdb9ae3ad514fc86ecf95c"
+  },
+  "usage": "R1/R2 interface check only. No trained weights or held-out metrics.",
+  "features": [
+    "similarity",
+    "attention",
+    "cache_age",
+    "feature_drift",
+    "motion_magnitude",
+    "gripper_state"
+  ],
+  "mean": [
+    0.9967990846114624,
+    0.0008761663702448564,
+    10.002029581850534,
+    0.0032009220395396295,
+    0.6286022730274002,
+    -0.2099644128113879
+  ],
+  "std": [
+    0.009732074083129249,
+    0.0008218113264974178,
+    15.861763266689827,
+    0.009732071937016033,
+    0.36190821761658737,
+    0.9777090289819075
+  ],
+  "rule": {
+    "age_p95": 39.9375,
+    "drift_p95": 0.022309185937047005
+  },
+  "scales": [
+    0.4363603089867517,
+    0.13912076340541793
+  ],
+  "zero_components": [],
+  "example_key": [
+    "libero_spatial",
+    0,
+    0,
+    5,
+    "spatial4090-overnight"
+  ]
+}
