@@ -1,0 +1,14 @@
+{
+  "p0_commit": "986bcbcd323c0ec1b4b51073ce23ad6f7e569fa7",
+  "p0_sha256": "31ba9f3dee769eac7432e81b5d85cc9b6cce51d7f8ace7fb718a5d6aa686679f",
+  "main_commit": "c219e9707009e3138ed6f27659f534508f18dcc5",
+  "round2_sha256": "44e7c821500f205aa010c3ca0f2a7074dbe820004945c759a3302b2936e15907",
+  "new_rows": 21,
+  "common_seed_n": 5,
+  "common_seed_success_spread_pp": 19.999999999999996,
+  "files": [
+    "results/round2/README.md",
+    "results/round2/episodes.csv",
+    "results/round2/offline.csv"
+  ]
+}
