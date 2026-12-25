@@ -1,0 +1,2 @@
+states,seed,suite,train_episodes,train_frames,train_informative,validation_frames,validation_informative,validation_pairs,v2_agreement,v41_agreement
+0,7,spatial,1,4,2,3,2,108,0.7135417,0.7135417
