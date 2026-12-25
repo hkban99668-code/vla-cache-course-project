@@ -1,11 +1,11 @@
 {
   "p0_commit": "986bcbcd323c0ec1b4b51073ce23ad6f7e569fa7",
   "p0_sha256": "31ba9f3dee769eac7432e81b5d85cc9b6cce51d7f8ace7fb718a5d6aa686679f",
-  "main_commit": "2ddd5913c894198cdbed1e239e7f03c650b393d0",
-  "round2_sha256": "67e439127af349ef90cb6655f8c1b85de37b78fd7dbc98925efe78538643f372",
-  "new_rows": 242,
-  "common_seed_n": 66,
-  "common_seed_success_spread_pp": 6.060606060606055,
+  "main_commit": "e0225fcb17c667fca4d18cd5525316b72c86be73",
+  "round2_sha256": "8b16304591ff501869cea50606ff4e1b8e83406222b1da5a0d4b8bc780f6da7c",
+  "new_rows": 312,
+  "common_seed_n": 100,
+  "common_seed_success_spread_pp": 4.0000000000000036,
   "files": [
     "results/round2/README.md",
     "results/round2/candidate/README.md",
@@ -18,7 +18,16 @@
     "results/round2/candidate/scorer.py",
     "results/round2/episodes.csv",
     "results/round2/goal/train_s00.csv",
+    "results/round2/goal/train_s01.csv",
+    "results/round2/goal/train_s02.csv",
+    "results/round2/goal/validation_s30.csv",
+    "results/round2/goal/validation_s31.csv",
     "results/round2/object/train_s00.csv",
-    "results/round2/offline.csv"
+    "results/round2/object/train_s01.csv",
+    "results/round2/object/train_s02.csv",
+    "results/round2/object/validation_s30.csv",
+    "results/round2/object/validation_s31.csv",
+    "results/round2/offline.csv",
+    "results/round2/sensitivity.py"
   ]
 }
