@@ -70,7 +70,7 @@ def coverage(repo,ref,files):
             output.append(dict(suite=su,split=split,shards=len(fs),episodes=len(present),expected_episodes=len(wanted),frames=len(sub),rows=len(flat),invalid_frames=len(bad),all_zero_label_frames=sum(all(float(r['sensitivity'])==0 for r in v) for v in sub.values()),all_zero_ratio=avg([all(float(r['sensitivity'])==0 for r in v) for v in sub.values()]),similarity_drift_pearson=corr([float(r['similarity']) for r in flat],[float(r['feature_drift']) for r in flat]),excluded_test_rows=excluded,missing_episodes=';'.join(f'{t}:{s}' for t,s in sorted(wanted-present)),bad_frames=';'.join(bad)))
     return output
 def main():
-    p=argparse.ArgumentParser();p.add_argument('--repo',type=Path,required=True);p.add_argument('--main',required=True);p.add_argument('--out',type=Path,required=True);a=p.parse_args()
+    p=argparse.ArgumentParser();p.add_argument('--repo',type=Path,required=True);p.add_argument('--main',required=True);p.add_argument('--out',type=Path,required=True);p.add_argument('--p1-only',action='store_true',help='Skip cross-suite P2 coverage; only compute frozen P0 and P1');a=p.parse_args()
     out=a.out;out.mkdir(parents=True,exist_ok=True);results=out/'results';results.mkdir(exist_ok=True)
     old,h0=rows(a.repo,P0,P0PATH);new,h1=rows(a.repo,a.main,R2)
     unique(old,['task','state','mode']); unique(new,['run','suite','task','state','mode'])
@@ -112,7 +112,8 @@ def main():
             if x and y: lat.append(latency(x,y,set(x)&set(y),run,suite,m+'-on'))
     write(results/'latency.csv',lat)
     files=git(a.repo,'ls-tree','-r','--name-only',a.main,'--','results/round2').decode().splitlines()
-    cov=coverage(a.repo,a.main,files);write(results/'coverage.csv',cov)
+    if a.p1_only: write(results/'coverage.csv',[{'status':'not_checked_in_this_P1_snapshot'}])
+    else: cov=coverage(a.repo,a.main,files);write(results/'coverage.csv',cov)
     meta=dict(p0_commit=P0,p0_sha256=h0,main_commit=a.main,round2_sha256=h1,new_rows=len(new),common_seed_n=len(common),common_seed_success_spread_pp=spread,files=files)
     (results/'metadata.json').write_text(json.dumps(meta,ensure_ascii=False,indent=2),encoding='utf-8')
     # SVG same frozen 10 task paired success differences; no cross-batch latency comparison.
