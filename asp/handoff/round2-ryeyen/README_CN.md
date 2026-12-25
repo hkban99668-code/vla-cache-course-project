@@ -1,10 +1,10 @@
-# 第二轮 RyeYen：P0/P1 CPU 配对分析（22:06 数据）
+# 第二轮 RyeYen：P0/P1 CPU 配对分析（04:02 数据）
 
 ## 冻结输入与复现
 - P0: main `986bcbcd323c0ec1b4b51073ce23ad6f7e569fa7`，600 回合，6种模式各100，相同 task/state。原始 CSV SHA256 `31ba9f3dee769eac7432e81b5d85cc9b6cce51d7f8ace7fb718a5d6aa686679f`。
-- P1: main `00f109e7de74f66fe3b046a250bffdb60695ecf5`，完整 CSV 730 行（P1 Spatial 330 行；其余跨套件400行未分析），SHA256 `6f42d9ca92f186fffa1dfaf86bcb2e5f506a8c393ca5ba89de59aabffea5faca`。动态采集未完，明确区分不同批次。
+- P1: main `e51bad3cb7d09fc3dd1247ec12a273708c202712`，完整 CSV 960 行（P1 Spatial 560 行；其余跨套件400行未分析），SHA256 `1d5b2c454fcd279ea06d699bdcab3c438ee25f493a200efa36d019ff9264fb9b`。动态采集未完，明确区分不同批次。
 - 任意已 fetch 相应提交的本地 Git 仓库中，Python ≥3.10，标准库，无需 GPU：
-  `python -B asp/handoff/round2-ryeyen/analyze.py --repo . --main 00f109e7de74f66fe3b046a250bffdb60695ecf5 --out reproduced-round2 --p1-only`
+  `python -B asp/handoff/round2-ryeyen/analyze.py --repo . --main e51bad3cb7d09fc3dd1247ec12a273708c202712 --out reproduced-round2 --p1-only`
 - 重复键检查、600回合覆盖、9胜9负、70/80与14/20断言通过。此快照仅核验 P0/P1，P2 尚未分析。
 - 每回合等权；胜=ASP成功对照失败、负=反之；差为 ASP 减对照。配对成功率 5000 次回合 bootstrap（seed42），精确双侧 McNemar，探索性未校正、不能证明等效；每任务10、未见任务20，小样本及同任务相关性均限制结论。新种子重复同初始状态不能合并当独立观测。
 
@@ -19,8 +19,9 @@
 ![每任务对照](results/by_task.svg)
 
 ## P1：随机种子成功率已完整，计时仍待补齐
-- 330 个 P1 Spatial 完整回合：timing 15 对；random17 100 个，random27 100 个；context7 ASP 100 个（86 成功）。各组100均不同初始状态覆盖齐，尚无同批 ASP/on/off/rule 计时对照，不据此计算加速或优越性。
-- timing 15 对（覆盖任务0–9、状态40及部分41）：开/关总动作时延 207.20/207.30ms（−0.09）；prefill 33.22/38.14ms（−4.91）；ms−prefill 173.98/169.16ms（+4.82）。Prefill下降几乎被其他开销抵消，总时延近乎相同；15对仍为滚动数据，不能据此宣称等效或显著加速。第一轮同批 on−off 总 +16.06、prefill +4.44、其他 +11.62ms；不跨时段比较绝对时延，不归因于单一模块。
+- 560 个 P1 Spatial 回合：timing on/off 各100，rule 60；random17 100 个，random27 100 个；context7 ASP 100 个（86 成功）。各100回合组均不同初始状态覆盖齐；尚无同 run 的 ASP 与 on/off/rule 对照，不能对 ASP 计算同批加速或优越性。
+- timing on/off 全100对（任务0–9、状态40–49）：开/关总动作时延 202.48/202.02ms（+0.45）；prefill 32.62/37.80ms（−5.18）；ms−prefill 169.86/164.22ms（+5.64）。Prefill下降被其他开销抵消，整体时延未下降；100对已齐，不能据此宣称等效或显著加速。第一轮同批 on−off 总 +16.06、prefill +4.44、其他 +11.62ms；不跨时段比较绝对时延，不归因于单一模块。
+- timing rule 首批60对，同批匹配状态上 rule/on/off 成功53/52/52，rule 相对 on 总时延+11.11ms、prefill−0.07ms、其他+11.18ms；相对 off 总+11.43ms、prefill−5.26ms、其他+16.69ms。rule 数据未齐，只报告60对描述性结果，不宣称优劣或归因于特定模块；此 run 的 rule 不是独立冻结 R1/R2 的证据。on/off 全100成功84/86。context7 ASP 与 timing 不同 run，仍不跨批直接归因。
 - 三种子各100个相同初始状态，均相对第一轮 on (84/100) 比较：
 
 |随机种子|成功率|配对胜/负|差（百分点）|探索性95% CI|精确双侧 p|
@@ -35,4 +36,4 @@
 ## P2 状态（仅元数据）
 用户要求暂缓 P2。本次 --p1-only 严格过滤为 Spatial timing/context7/random17/random27，只记录完整输入的哈希与行数；未计算 Goal/Object 时延、标签或覆盖指标。coverage.csv 标明未核验。
 
-P0 不变，P1 从固定 Git commit 重跑并核验730行中 P1 Spatial 330 行（blob 016fc30d6eb9ffd627a04289bbc7b91533358f48）。仅 CPU，不开启GPU、不改main。主实验端负责采集、训练与选型。
+P0 不变，P1 从固定 Git commit 重跑并核验960行中 P1 Spatial 560 行（blob 7f0ad09197df3a56a4b45a16d9e4913df53181b6）。仅 CPU，不开启GPU、不改main。主实验端负责采集、训练与选型。
