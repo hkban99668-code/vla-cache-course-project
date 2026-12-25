@@ -17,8 +17,8 @@ def fit(training, seed):
     mean = x.mean(0)
     std = np.maximum(x.std(0), 1e-8)
     z = (x - mean) / std
-    coef = np.linalg.solve(z.T @ z + 0.1 * len(z) * np.eye(z.shape[1]), z.T @ (y - y.mean()))
-    return lambda features: (features - mean) / std @ coef + y.mean()
+    coef = np.linalg.solve(np.einsum('ij,ik->jk', z, z) + 0.1 * len(z) * np.eye(z.shape[1]), np.einsum('ij,i->j', z, y - y.mean()))
+    return lambda features: np.einsum('...j,j->...', (features - mean) / std, coef) + y.mean()
 
 
 def main():
