@@ -1,0 +1,9 @@
+test_fail_closed (test_frozen_rule_adapter.AdapterTests.test_fail_closed) ... ok
+test_pinned_runner_build (test_frozen_rule_adapter.AdapterTests.test_pinned_runner_build) ... ok
+test_real_replay_exact (test_frozen_rule_adapter.AdapterTests.test_real_replay_exact) ... ok
+test_tie_stable (test_frozen_rule_adapter.AdapterTests.test_tie_stable) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.021s
+
+OK

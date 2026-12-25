@@ -1,0 +1,13 @@
+{
+  "purpose": "development_smoke",
+  "episodes": [
+    {
+      "task": 0,
+      "state": 0
+    },
+    {
+      "task": 1,
+      "state": 0
+    }
+  ]
+}
