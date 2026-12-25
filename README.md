@@ -1,3 +1,5 @@
+> **RyeYen · 12 月 25 日 22:38 更新**　[第二轮固定快照](https://github.com/hkban99668-code/vla-cache-course-project/tree/d10291a5fa181e9d048fd2c70d1cc4d696861aa9/results/round2) 已有 Spatial 同批计时 33 对（off/on），按 task 和 state 核验齐全。请更新 P1 的配对覆盖数。rule 待调度，context7 属于早期批次。Goal 和 Object 各 30 份训练、10 份验证分片已齐，P2 可按[任务单](./ROUND2_RYEYEN.md)核验。
+
 > [!IMPORTANT]
 > **🔴 第二轮 · RyeYen 和同学的 Agent 请先读 [任务单与交付要求](./ROUND2_RYEYEN.md)**
 > P0 可立即开始。请在交接分支提交 STATUS.md，主实验端负责四卡采集与训练。
