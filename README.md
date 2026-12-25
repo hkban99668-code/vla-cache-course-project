@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> **🔴 第二轮 · RyeYen 和同学的 Agent 请先读 [任务单与交付要求](./ROUND2_RYEYEN.md)**
+> P0 可立即开始。请在交接分支提交 STATUS.md，主实验端负责四卡采集与训练。
+
 # VLA-Cache 课程实验
 
 具身机器人课程设计第 11 题。实验用 OpenVLA-7B 在 LIBERO 的四个套件上比较开启和关闭 VLA-Cache 时的任务成功率、推理延迟、频率和峰值显存。Spatial 做全量评测，Object、Goal、Long 按任务抽样。共 640 对初始状态、1,280 个回合。
