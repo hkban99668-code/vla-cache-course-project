@@ -1,0 +1,1 @@
+{"train": [["goal", 0, 0], ["object", 0, 0], ["spatial", 0, 0], ["goal", 1, 0], ["object", 1, 0], ["spatial", 2, 0], ["spatial", 4, 0], ["spatial", 6, 0]], "validation": [["goal", 0, 33], ["goal", 1, 33], ["object", 0, 33], ["spatial", 0, 33], ["spatial", 2, 33], ["spatial", 4, 33]]}
