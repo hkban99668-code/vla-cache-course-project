@@ -73,6 +73,8 @@ def main():
     p=argparse.ArgumentParser();p.add_argument('--repo',type=Path,required=True);p.add_argument('--main',required=True);p.add_argument('--out',type=Path,required=True);p.add_argument('--p1-only',action='store_true',help='Skip cross-suite P2 coverage; only compute frozen P0 and P1');a=p.parse_args()
     out=a.out;out.mkdir(parents=True,exist_ok=True);results=out/'results';results.mkdir(exist_ok=True)
     old,h0=rows(a.repo,P0,P0PATH);new,h1=rows(a.repo,a.main,R2)
+    total_input_rows=len(new)
+    if a.p1_only: new=[r for r in new if r['suite']=='libero_spatial' and r['run'] in ('timing','context7','random17','random27')]
     unique(old,['task','state','mode']); unique(new,['run','suite','task','state','mode'])
     for r in old+new:
         if r['success'] not in ('0','1') or not all(math.isfinite(float(r[k])) and float(r[k])>=0 for k in ('ms','prefill')): raise ValueError('invalid metrics')
@@ -114,7 +116,7 @@ def main():
     files=git(a.repo,'ls-tree','-r','--name-only',a.main,'--','results/round2').decode().splitlines()
     if a.p1_only: write(results/'coverage.csv',[{'status':'not_checked_in_this_P1_snapshot'}])
     else: cov=coverage(a.repo,a.main,files);write(results/'coverage.csv',cov)
-    meta=dict(p0_commit=P0,p0_sha256=h0,main_commit=a.main,round2_sha256=h1,new_rows=len(new),common_seed_n=len(common),common_seed_success_spread_pp=spread,files=files)
+    meta=dict(p0_commit=P0,p0_sha256=h0,main_commit=a.main,round2_sha256=h1,new_rows=len(new),total_input_rows=total_input_rows,p1_only=a.p1_only,common_seed_n=len(common),common_seed_success_spread_pp=spread,files=files)
     (results/'metadata.json').write_text(json.dumps(meta,ensure_ascii=False,indent=2),encoding='utf-8')
     # SVG same frozen 10 task paired success differences; no cross-batch latency comparison.
     svg=['<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560"><rect width="960" height="560" fill="#fff"/><g font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif"><text x="35" y="36" font-size="24" font-weight="bold">第一轮：每任务 ASP 成功率差（百分点）</text><text x="35" y="64" font-size="15">每任务10个配对回合，探索性；右为 ASP 更好</text><line x1="500" y1="85" x2="500" y2="486" stroke="#333"/>']
