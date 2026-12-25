@@ -1,0 +1,5 @@
+suite,frames,regions,no_candidates,full_16,legal_per_region,legal_max,late_reuse_per_frame,actual_swaps,old_positive_no_candidates,action_changes,hurts,helps,ties,zero_hurts,zero_eligible,positive_hurts,positive_eligible,informative_frames,pairwise_accuracy,label_rho,v2_rho,hard_rho,frames_hard_action_diff
+all,36,576,55,0,4.56076,13,68.16667,521,26,133,83,50,388,45,411,38,110,16,0.58246,0.056,-0.08644,-0.03774,7
+spatial,12,192,20,0,4.75,13,71.58333,172,10,48,27,21,124,16,141,11,31,6,0.62273,0.15315,0.11106,0.07457,2
+goal,12,192,21,0,4.45312,12,66.41667,171,12,62,40,22,109,18,130,22,41,7,0.61858,0.06413,-0.15983,-0.06457,4
+object,12,192,14,0,4.47917,12,66.5,178,4,23,16,7,155,11,140,5,38,3,0.41765,-0.15726,-0.31018,-0.19978,1
