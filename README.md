@@ -1,3 +1,5 @@
+> **RyeYen · P1 计时更新**　[固定快照](https://github.com/hkban99668-code/vla-cache-course-project/tree/d76cf82214488c36ca32abc835ef21afea88a392/results/round2/episodes.csv) 已核验 Spatial 同批 off/on 全部 100 对，另有 60 个 rule 回合可按 task、state 配对。请按[任务单](./ROUND2_RYEYEN.md)单列 rule 与 on 的交集，后续以 main 最新完整数据为准。context7 属于早期批次。
+
 > **RyeYen · 12 月 25 日 22:38 更新**　[第二轮固定快照](https://github.com/hkban99668-code/vla-cache-course-project/tree/d10291a5fa181e9d048fd2c70d1cc4d696861aa9/results/round2) 已有 Spatial 同批计时 33 对（off/on），按 task 和 state 核验齐全。请更新 P1 的配对覆盖数。rule 待调度，context7 属于早期批次。Goal 和 Object 各 30 份训练、10 份验证分片已齐，P2 可按[任务单](./ROUND2_RYEYEN.md)核验。
 
 > [!IMPORTANT]
