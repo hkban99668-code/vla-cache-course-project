@@ -1,0 +1,109 @@
+{
+  "ref": "80d195f3a30b354cadb4bb1f8d803a7b4cc9b533",
+  "archive_sha256": "2991f6df5fae34dd391b8fe35a7438cfda692bb89864af0838426e7cce07bd9c",
+  "sessions": [
+    "run_20261226_150310_0"
+  ],
+  "a10": {
+    "n": 100,
+    "wins": 10,
+    "losses": 7,
+    "both_success": 79,
+    "both_fail": 4,
+    "difference_pp": 3.0,
+    "exact_p": 0.629058837890625,
+    "full_success": 86,
+    "full_ms": 375.51446368159105,
+    "full_prefill": 93.35645534946039,
+    "full_steps": 122.71,
+    "full_peak_mib": 15236.186572265626,
+    "full_wall_s": 68.74844642518816,
+    "full_visual_skip_pct": 0.0,
+    "v5_success": 89,
+    "v5_ms": 366.55004437852006,
+    "v5_prefill": 66.35113752258918,
+    "v5_steps": 121.31,
+    "v5_peak_mib": 15193.473540039062,
+    "v5_wall_s": 66.90064574671996,
+    "v5_visual_skip_pct": 25.169585489357296,
+    "speedup": 1.0244561948376518,
+    "prefill_speedup": 1.4070061017066553,
+    "residual_delta_ms": 18.04089852380021
+  },
+  "rtx4090": {
+    "n": 100,
+    "wins": 7,
+    "losses": 6,
+    "both_success": 80,
+    "both_fail": 7,
+    "difference_pp": 1.0,
+    "exact_p": 1.0,
+    "full_success": 86,
+    "full_ms": 205.756467260302,
+    "full_prefill": 37.56656831037202,
+    "full_steps": 125.1,
+    "full_peak_mib": 15236.255673828126,
+    "full_wall_s": 53.2438914677687,
+    "full_visual_skip_pct": 0.0,
+    "v5_success": 87,
+    "v5_ms": 218.1932901696529,
+    "v5_prefill": 32.58616622848091,
+    "v5_steps": 122.63,
+    "v5_peak_mib": 15189.894770507812,
+    "v5_wall_s": 53.66412111524027,
+    "v5_visual_skip_pct": 25.194634099093566,
+    "speedup": 0.9430008920087285,
+    "prefill_speedup": 1.152837926590399,
+    "residual_delta_ms": 17.417224991242
+  },
+  "a10_ci95": {
+    "success_pp": [
+      -4,
+      10
+    ],
+    "speedup": [
+      1.0233231016913915,
+      1.0256081526600027
+    ],
+    "delta_ms": [
+      -9.382195855244778,
+      -8.555448829912736
+    ],
+    "delta_prefill": [
+      -27.13383194935815,
+      -26.879504079574907
+    ],
+    "delta_wall_s": [
+      -6.190157847529626,
+      2.5633984803617933
+    ]
+  },
+  "rtx4090_ci95": {
+    "success_pp": [
+      -5,
+      8
+    ],
+    "speedup": [
+      0.9381285232438675,
+      0.9477539736775659
+    ],
+    "delta_ms": [
+      11.372302785178201,
+      13.538316273131784
+    ],
+    "delta_prefill": [
+      -5.016565204961302,
+      -4.942563388214969
+    ],
+    "delta_wall_s": [
+      -2.4734414584981277,
+      3.3352836258756
+    ]
+  },
+  "agreement": {
+    "full_same_cmd_as_4090": 0,
+    "full_same_success_as_4090": 82,
+    "v5_same_cmd_as_4090": 0,
+    "v5_same_success_as_4090": 86
+  }
+}
