@@ -1,11 +1,11 @@
 {
   "collected": {
-    "goal_dev": 12,
-    "goal_train": 2,
+    "goal_dev": 14,
+    "goal_train": 6,
     "spatial_train": 64,
     "spatial_dev": 16
   },
-  "candidates": 8539,
+  "candidates": 9142,
   "early": {
     "n": 16,
     "success": 14,
@@ -71,8 +71,8 @@
       ]
     },
     "goal": {
-      "train": 2,
-      "dev": 12
+      "train": 6,
+      "dev": 14
     },
     "object": {
       "train": 0,
