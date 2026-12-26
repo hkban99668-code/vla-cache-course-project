@@ -1,5 +1,5 @@
 {
-  "episodes": 481,
+  "episodes": 493,
   "target": 1520,
   "counts_episodes_and_complete_groups": {
     "spatial/ablate_130": [
@@ -11,8 +11,12 @@
       100
     ],
     "spatial/scan_50": [
-      53,
-      25
+      64,
+      32
+    ],
+    "spatial/scan_100": [
+      1,
+      0
     ]
   }
 }
