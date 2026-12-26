@@ -1,0 +1,48 @@
+{
+  "collected": {
+    "spatial_train": 5
+  },
+  "candidates": 427,
+  "early": {
+    "n": 0,
+    "success": 0,
+    "comparison": {
+      "n": 0,
+      "v5": 0,
+      "v2": 0,
+      "wins": 0,
+      "losses": 0
+    }
+  },
+  "paired": {
+    "n": 0,
+    "success": 0,
+    "comparison": {
+      "n": 0,
+      "v5": 0,
+      "v2": 0,
+      "wins": 0,
+      "losses": 0
+    }
+  },
+  "control": {
+    "n": 0,
+    "success": 0
+  },
+  "finished": false,
+  "failed": [],
+  "rolling": {
+    "spatial": {
+      "train": 5,
+      "dev": 0
+    },
+    "goal": {
+      "train": 0,
+      "dev": 0
+    },
+    "object": {
+      "train": 0,
+      "dev": 0
+    }
+  }
+}
