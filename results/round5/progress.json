@@ -16,19 +16,19 @@
     }
   },
   "paired": {
-    "n": 13,
-    "success": 12,
+    "n": 17,
+    "success": 16,
     "comparison": {
-      "n": 1,
-      "v5": 1,
-      "v2": 1,
-      "wins": 0,
+      "n": 6,
+      "v5": 6,
+      "v2": 5,
+      "wins": 1,
       "losses": 0
     }
   },
   "control": {
-    "n": 16,
-    "success": 16
+    "n": 19,
+    "success": 18
   },
   "finished": false,
   "failed": [],
