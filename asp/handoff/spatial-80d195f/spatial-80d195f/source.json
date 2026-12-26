@@ -1,0 +1,21 @@
+{
+  "commit": "80d195f3a30b354cadb4bb1f8d803a7b4cc9b533",
+  "path": "results/round2/episodes.csv",
+  "sha256": "28a9b804424e549b04b3400b80185961d35dedc87975ed724390e21b068bd091",
+  "previous": "25f34f2921d6f85b6209df2e901c8ea0c170b068",
+  "history": "986bcbcd323c0ec1b4b51073ce23ad6f7e569fa7",
+  "total": 1000,
+  "rule_pairs": 100,
+  "common_states": [
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49
+  ]
+}
