@@ -1,0 +1,38 @@
+{
+  "meta": {
+    "tag": "close",
+    "sort_seed": 0,
+    "suite": "libero_spatial",
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "torch": "2.9.1+cu128",
+    "cuda": "12.8",
+    "dtype": "bf16",
+    "cap": 220,
+    "seed": 7,
+    "wait": 10,
+    "env_seed": 0,
+    "weights": {
+      "model-00001-of-00004.safetensors": 4925122448,
+      "model-00002-of-00004.safetensors": 4947392496,
+      "model-00003-of-00004.safetensors": 4947417456,
+      "model-00004-of-00004.safetensors": 262668432
+    },
+    "repos": "vla-cache a4909880573868dee2769343d52e793c0341678b\nLIBERO spatial 8f1084e3132a39270c3a13ebe37270a43ece2a01\ntransformers-cache 2302fce58afa3a4f8461625b1394f9e9c8a7f1ea\n",
+    "runner": "b5003914c93f8d5bc6383e7a13ae26e5a0bb0232f4bfad85415b4b291a1e5751",
+    "loader": "c331ed64aa1e0634430e7ddeebce4198b36fc36f1d1a0ac27a87a5c476937ce0",
+    "llama": "8ba89a545ade3f3ee3176fea6c68f61ba36fcf988b1a4b3dadd570fc011c3547",
+    "api": "060f4bc360026755706b4cff391c5b7ac1ada784b31806af386a004d295aba27",
+    "config": "a2de1404c39c5608cc11917904ec610bf55a35b670b02db2ad71efb04a80b39e",
+    "model_sha": "3ce7af34ff3b185a6f24cbdcb37fa676c403a3731451253d986cee20d055fcc9",
+    "adapter_sha": "64ce2c398a9914888f222353c02486028256878f258710d6314a3c93f34f50fd",
+    "budget_sha": "c21634e7f3c2aa0d7f1289c995f00fa3c2d24d98520e2ccdf9a03a1b2970a0d1"
+  },
+  "args": {
+    "suite": "spatial",
+    "check": false,
+    "limit": 1000,
+    "rank": 3,
+    "job": "asp",
+    "world": 4
+  }
+}
