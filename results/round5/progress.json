@@ -1,8 +1,8 @@
 {
   "collected": {
-    "spatial_train": 12
+    "spatial_train": 19
   },
-  "candidates": 1089,
+  "candidates": 1756,
   "early": {
     "n": 0,
     "success": 0,
@@ -33,7 +33,7 @@
   "failed": [],
   "rolling": {
     "spatial": {
-      "train": 12,
+      "train": 19,
       "dev": 0
     },
     "goal": {
