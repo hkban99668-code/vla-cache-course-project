@@ -1,0 +1,349 @@
+{
+  "source": "80d195f3a30b354cadb4bb1f8d803a7b4cc9b533",
+  "prior": "0eb963d1468b7049dbf773447a54c544396aa4d5",
+  "task_ref": "1a836cb3db8e47e0c7d292c71a4fa77d47f3b900",
+  "script_sha256": "32915e2c5a01406505ec0a57a7870cf3e4cdd96f9ea77d753f01699da6912b50",
+  "protocol": {
+    "adapter_sha": "64ce2c398a9914888f222353c02486028256878f258710d6314a3c93f34f50fd",
+    "api": "060f4bc360026755706b4cff391c5b7ac1ada784b31806af386a004d295aba27",
+    "budget_sha": "6c7d30579e701ba7c594ffa8660e143953c29056962fc63a28e29ac613a205e8",
+    "cap": 220,
+    "config": "a2de1404c39c5608cc11917904ec610bf55a35b670b02db2ad71efb04a80b39e",
+    "cuda": "12.8",
+    "dtype": "bf16",
+    "env_seed": 0,
+    "llama": "8ba89a545ade3f3ee3176fea6c68f61ba36fcf988b1a4b3dadd570fc011c3547",
+    "loader": "c331ed64aa1e0634430e7ddeebce4198b36fc36f1d1a0ac27a87a5c476937ce0",
+    "model_sha": "3ce7af34ff3b185a6f24cbdcb37fa676c403a3731451253d986cee20d055fcc9",
+    "repos": "vla-cache a4909880573868dee2769343d52e793c0341678b\nLIBERO spatial 8f1084e3132a39270c3a13ebe37270a43ece2a01\ntransformers-cache 2302fce58afa3a4f8461625b1394f9e9c8a7f1ea\n",
+    "seed": 7,
+    "sort_seed": 0,
+    "suite": "libero_spatial",
+    "torch": "2.9.1+cu128",
+    "wait": 10,
+    "weights": {
+      "model-00001-of-00004.safetensors": 4925122448,
+      "model-00002-of-00004.safetensors": 4947392496,
+      "model-00003-of-00004.safetensors": 4947417456,
+      "model-00004-of-00004.safetensors": 262668432
+    }
+  },
+  "weights_sha256": {
+    "model-00001-of-00004.safetensors": "094ba8d798d0e13152230897e893d4d12ca3fe11ddb218f27545b1e6e7536134",
+    "model-00002-of-00004.safetensors": "086780bb21b61eee9fb54acc0b938017c599e9d741bcdda18da23c4617fa36d7",
+    "model-00003-of-00004.safetensors": "d696e042cf49abd0b5846e73cbd4931d75a5467ae44857bf8e54a90ed6588308",
+    "model-00004-of-00004.safetensors": "234f92229d4055749c17e904e4d3f1c9a9af3eb13f96f14eaaa4530c0c376473"
+  },
+  "hardware": "NVIDIA A10, 620.70.10, 23028 MiB",
+  "python": "3.10.22",
+  "versions": {
+    "torch": "2.9.1",
+    "torchvision": "0.24.1",
+    "transformers": "4.47.0",
+    "tensorflow": "2.15.0",
+    "numpy": "1.26.4",
+    "robosuite": "1.4.1",
+    "mujoco": "3.2.6",
+    "Pillow": "12.3.0",
+    "timm": "0.9.10"
+  },
+  "cuda": "12.8",
+  "torch": "2.9.1+cu128",
+  "attention_config": "sdpa",
+  "attention_class": "LlamaSdpaAttention",
+  "renderer": {
+    "backend": "glx",
+    "software": "1",
+    "xvfb": true
+  },
+  "cpu_threads": 2,
+  "interop_threads": 28,
+  "cpu_affinity_count": 28,
+  "omp": "2",
+  "gpu_processes_after_load": 1,
+  "gpu_processes_before_load": 0,
+  "workers": 1,
+  "warmups_per_mode": 3,
+  "cases": [
+    [
+      0,
+      41
+    ],
+    [
+      0,
+      42
+    ],
+    [
+      0,
+      44
+    ],
+    [
+      1,
+      44
+    ],
+    [
+      2,
+      41
+    ],
+    [
+      2,
+      48
+    ],
+    [
+      4,
+      42
+    ],
+    [
+      6,
+      41
+    ],
+    [
+      6,
+      48
+    ],
+    [
+      7,
+      43
+    ],
+    [
+      7,
+      48
+    ],
+    [
+      9,
+      44
+    ]
+  ],
+  "dev_tasks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "dev_state": 32,
+  "dev_steps": 20,
+  "start_unix": 1798294296.97357,
+  "load_s": 4.1000808810058516,
+  "ready_unix": 1798294389.2873201,
+  "course_units_per_hour": 3.3,
+  "currency": "NA",
+  "hourly_money_price": "NA",
+  "additional_payment": 0,
+  "end_unix": 1798295939.222502,
+  "gpu_processes_end": 1,
+  "counts": {
+    "probe": 72,
+    "reference": 160,
+    "detail": 960,
+    "control": 320
+  },
+  "steps_sha256": "e8678ea46b343f5eb1ed33fc34db54c77f49b027288a96540f479ac4d263ec82",
+  "session_history": [
+    1798294296.97357
+  ],
+  "billing": {
+    "plan": "Cloud Studio course credits only",
+    "units": "course credits per instance hour",
+    "rate": 3.3,
+    "money_hourly_rate": "NA",
+    "currency": "NA",
+    "extra_payment": 0,
+    "accounting": "Single A10, one worker, no unrelated jobs. Charge once for the whole instance. No attribution of simultaneous intervals or per-success cost.",
+    "start_approx": "2026-12-26T22:06:00.000+08:00",
+    "stopped_observed": "2026-12-26T22:41:20.000+08:00",
+    "pre_run_setup_and_idle_s_approx": 336.97,
+    "process_until_last_block_s": 1642.25,
+    "preflight_including_load_s": 92.31,
+    "model_load_s": 4.1,
+    "post_run_export_and_idle_s_approx": 140.78,
+    "estimated_course_units": 1.943,
+    "exact_idle_s": "NA",
+    "idle_note": "Minute-resolution start estimate. Setup and post-run windows include active checks and transfer. GPU idle time not sampled continuously.",
+    "billing_delta_display_approx": 1.86,
+    "billing_note": "Display difference measured before Stop, not a settled charge. No power telemetry."
+  },
+  "job_start": "2026-12-26T22:11:36.973+08:00",
+  "last_block": "2026-12-26T22:38:59.222+08:00",
+  "shutdown_confirmed": true,
+  "execution": "One process. No training. No rerun of 100 paired episodes.",
+  "title": "LIBERO Spatial A10 first-action diagnostics and fixed frame replay",
+  "attention_observed": "LlamaSdpaAttention warned about output_attentions=True and fallback to manual attention. No claim that all submodules use the same kernel.",
+  "provenance": {
+    "task": "results/close1520/A10_FINAL.md",
+    "runner_commit": "1892256da3978c970dbb3c078a5ddf524fb2e440",
+    "history_actions": "80d195f RTX4090 per-task traces and 0eb963d A10 raw JSON step 0. Extracted for the selected cases only."
+  },
+  "sha256_conventions": {
+    "image": "224x224 RGB C order, uint8, after 10 waits for initial image",
+    "tensor": "contiguous raw pixel_values at first multimodal forward",
+    "input_ids": "contiguous little endian int64"
+  },
+  "scope": {
+    "probe": "12 cases x 2 modes x 3 resets",
+    "reference": "8 tasks x 20 Full KV commands",
+    "detail": "8 tasks x 20 frames x 2 modes x 3 repeats",
+    "control": "8 tasks x 20 frames x 2 modes x 1 uninstrumented repeat",
+    "warmup": "3 calls per mode, separate warmup.csv",
+    "closed_loop_episodes": 0
+  },
+  "files": {
+    "A10-close-1226.zip": {
+      "bytes": 817886,
+      "sha256": "c5bb00e865092bf9ff06ab987680c9b39bdcf3d340ff00d649637926dfae7f9e"
+    },
+    "STATUS.md": {
+      "bytes": 932,
+      "sha256": "af3d13d0c298e0cee8db9a5a78810404f257928ac6412badbb178d0a4b6f8ecf"
+    },
+    "PROTOCOL.md": {
+      "bytes": 5537,
+      "sha256": "3af4c92762780359aaa7f446dfec29b853c7dcf5806f32514b3e2b17df944865"
+    },
+    "summary.md": {
+      "bytes": 6342,
+      "sha256": "ef504f34ae58d825efd08c8c4d0df8c4d1eff520f0faba1c424cc1d401f684db"
+    },
+    "steps.csv": {
+      "bytes": 1305502,
+      "sha256": "e8678ea46b343f5eb1ed33fc34db54c77f49b027288a96540f479ac4d263ec82"
+    },
+    "warmup.csv": {
+      "bytes": 3860,
+      "sha256": "3f52289c7807b95982ca97ab2aab6a47cd56b5e3298139994add2630383665c2"
+    },
+    "runtime.json": {
+      "bytes": 3648,
+      "sha256": "6e845708f8c878a0ccf624df5e5846e88a9e53a6e7fee55a687ccd6ef443000d"
+    },
+    "first_step.json": {
+      "bytes": 13347,
+      "sha256": "95e48266a78a9e370976d77dc740d99f1a1889e3cb8556b754dea6c40dea3b86"
+    },
+    "divergence.csv": {
+      "bytes": 2933,
+      "sha256": "504d198d3f82ed4a24014f18c566fdd072a28c02800ca26b0aa70a61d7e06ca9"
+    },
+    "history_actions.json": {
+      "bytes": 23955,
+      "sha256": "c4a5ea8bab50d818b6e2c7c1a27d928c90d033ad80b36d225cf913014c7d04fa"
+    },
+    "first_divergence.csv": {
+      "bytes": 9790,
+      "sha256": "b255f3adbb156a1d87ac404aade212c4afa703e6c31ad320384ac48c52777506"
+    },
+    "timing.csv": {
+      "bytes": 152581,
+      "sha256": "b5f54a883b5a3291fcbb50c3dd135f85685542ab38a425a3e73ae019b115bab7"
+    },
+    "replay_first.csv": {
+      "bytes": 1247,
+      "sha256": "9ec3eb659590eba57ff511bfc756a7075541d57ef6b8658fa94b9a4e241e6f29"
+    },
+    "replay_checks.csv": {
+      "bytes": 29301,
+      "sha256": "d4c3b90e2b03ba09e4ea65df7412d6de3da89746a8932bac339bd4d4e2c74a60"
+    },
+    "paired_timing.csv": {
+      "bytes": 115798,
+      "sha256": "f05aa88650aa1a81c1206e1bd41fbbe0196a7c9caf08fc399388030b247971c1"
+    },
+    "run_close.py": {
+      "bytes": 21796,
+      "sha256": "32915e2c5a01406505ec0a57a7870cf3e4cdd96f9ea77d753f01699da6912b50"
+    },
+    "launch.sh": {
+      "bytes": 912,
+      "sha256": "164f8003465c55461c319aaf4aa55b9e813f1343d3cfab822bc814f54a347515"
+    },
+    "audit_close.py": {
+      "bytes": 12372,
+      "sha256": "4711fa769057ce4a56f161f802790a857955c61d89180715da0c9fc27985919b"
+    },
+    "paired_timing.py": {
+      "bytes": 2307,
+      "sha256": "57521ab3db68a2d6a9a820a91794bf1cacd522eb249a6f604115083498f25523"
+    },
+    "extract_history.py": {
+      "bytes": 1326,
+      "sha256": "f7f33d07249526c190288d85eb25205095c5b3e5568239425a2830e29a2e1c7c"
+    }
+  },
+  "archive_members": {
+    "divergence.csv": {
+      "bytes": 2933,
+      "sha256": "504d198d3f82ed4a24014f18c566fdd072a28c02800ca26b0aa70a61d7e06ca9"
+    },
+    "first_step.json": {
+      "bytes": 13347,
+      "sha256": "95e48266a78a9e370976d77dc740d99f1a1889e3cb8556b754dea6c40dea3b86"
+    },
+    "frames/t00_s41.png": {
+      "bytes": 53023,
+      "sha256": "5c0250bfe70d5263ecc76e5e7d2b5688081942e6939f7c7810ef3442f19d5ec6"
+    },
+    "frames/t00_s42.png": {
+      "bytes": 53126,
+      "sha256": "b6f4f73a476e8b43e6d73a473f3411a4653b0fa826fe3a5d9bb9fb3b4c9c79f2"
+    },
+    "frames/t00_s44.png": {
+      "bytes": 53388,
+      "sha256": "3d389f76d198f804b6fb2ab3c19b4e7df4cdc2dadb5e6faf817ce74e939a4b89"
+    },
+    "frames/t01_s44.png": {
+      "bytes": 53994,
+      "sha256": "1ae91d1124106e4c1ba247da32e4da7a40630044333287bb92cc2f1296ffdf90"
+    },
+    "frames/t02_s41.png": {
+      "bytes": 54323,
+      "sha256": "59adbcad4fe2462b612c525c06ec64e9a2ba9f52fcc0829d2f51f9b18948728a"
+    },
+    "frames/t02_s48.png": {
+      "bytes": 54206,
+      "sha256": "31eb185ba7aedb97446a97804603bf0d1ba8f6d5136559b4c38abef029ffc285"
+    },
+    "frames/t04_s42.png": {
+      "bytes": 53467,
+      "sha256": "6deaed7025a667a27b7aca3242a254b1e3556baff1a1815885ff9dd75a575b3a"
+    },
+    "frames/t06_s41.png": {
+      "bytes": 53367,
+      "sha256": "56c62a8ef6d4d1722f70390c0b487e8e3750c3578fcfa89981d14519a6bc0886"
+    },
+    "frames/t06_s48.png": {
+      "bytes": 53001,
+      "sha256": "76c03ae220db6ae25a4f8d3379c836b8ae806eee6b8a36104754064b0d51f83e"
+    },
+    "frames/t07_s43.png": {
+      "bytes": 52577,
+      "sha256": "760fc563636cf5094fd9e8afff528dfedf4f5867d6d5db48c861169936ef5d28"
+    },
+    "frames/t07_s48.png": {
+      "bytes": 52089,
+      "sha256": "ccee159ef419a21bd1273e411d4f35e1ea9eec2e8a5c9f40a0e3bea1b26cda8c"
+    },
+    "frames/t09_s44.png": {
+      "bytes": 52625,
+      "sha256": "4aa6a1e05cb2dcbb393b202d9b4ca999024b7cad8ec439b8ce0b048b4cf03616"
+    },
+    "run_close.py": {
+      "bytes": 21796,
+      "sha256": "32915e2c5a01406505ec0a57a7870cf3e4cdd96f9ea77d753f01699da6912b50"
+    },
+    "runtime.json": {
+      "bytes": 3648,
+      "sha256": "6e845708f8c878a0ccf624df5e5846e88a9e53a6e7fee55a687ccd6ef443000d"
+    },
+    "steps.csv": {
+      "bytes": 1305502,
+      "sha256": "e8678ea46b343f5eb1ed33fc34db54c77f49b027288a96540f479ac4d263ec82"
+    },
+    "warmup.csv": {
+      "bytes": 3860,
+      "sha256": "3f52289c7807b95982ca97ab2aab6a47cd56b5e3298139994add2630383665c2"
+    }
+  }
+}

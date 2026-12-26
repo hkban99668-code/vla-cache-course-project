@@ -1,0 +1,148 @@
+{
+  "source": "80d195f3a30b354cadb4bb1f8d803a7b4cc9b533",
+  "prior": "0eb963d1468b7049dbf773447a54c544396aa4d5",
+  "task_ref": "1a836cb3db8e47e0c7d292c71a4fa77d47f3b900",
+  "script_sha256": "32915e2c5a01406505ec0a57a7870cf3e4cdd96f9ea77d753f01699da6912b50",
+  "protocol": {
+    "adapter_sha": "64ce2c398a9914888f222353c02486028256878f258710d6314a3c93f34f50fd",
+    "api": "060f4bc360026755706b4cff391c5b7ac1ada784b31806af386a004d295aba27",
+    "budget_sha": "6c7d30579e701ba7c594ffa8660e143953c29056962fc63a28e29ac613a205e8",
+    "cap": 220,
+    "config": "a2de1404c39c5608cc11917904ec610bf55a35b670b02db2ad71efb04a80b39e",
+    "cuda": "12.8",
+    "dtype": "bf16",
+    "env_seed": 0,
+    "llama": "8ba89a545ade3f3ee3176fea6c68f61ba36fcf988b1a4b3dadd570fc011c3547",
+    "loader": "c331ed64aa1e0634430e7ddeebce4198b36fc36f1d1a0ac27a87a5c476937ce0",
+    "model_sha": "3ce7af34ff3b185a6f24cbdcb37fa676c403a3731451253d986cee20d055fcc9",
+    "repos": "vla-cache a4909880573868dee2769343d52e793c0341678b\nLIBERO spatial 8f1084e3132a39270c3a13ebe37270a43ece2a01\ntransformers-cache 2302fce58afa3a4f8461625b1394f9e9c8a7f1ea\n",
+    "seed": 7,
+    "sort_seed": 0,
+    "suite": "libero_spatial",
+    "torch": "2.9.1+cu128",
+    "wait": 10,
+    "weights": {
+      "model-00001-of-00004.safetensors": 4925122448,
+      "model-00002-of-00004.safetensors": 4947392496,
+      "model-00003-of-00004.safetensors": 4947417456,
+      "model-00004-of-00004.safetensors": 262668432
+    }
+  },
+  "weights_sha256": {
+    "model-00001-of-00004.safetensors": "094ba8d798d0e13152230897e893d4d12ca3fe11ddb218f27545b1e6e7536134",
+    "model-00002-of-00004.safetensors": "086780bb21b61eee9fb54acc0b938017c599e9d741bcdda18da23c4617fa36d7",
+    "model-00003-of-00004.safetensors": "d696e042cf49abd0b5846e73cbd4931d75a5467ae44857bf8e54a90ed6588308",
+    "model-00004-of-00004.safetensors": "234f92229d4055749c17e904e4d3f1c9a9af3eb13f96f14eaaa4530c0c376473"
+  },
+  "hardware": "NVIDIA A10, 620.70.10, 23028 MiB",
+  "python": "3.10.22",
+  "versions": {
+    "torch": "2.9.1",
+    "torchvision": "0.24.1",
+    "transformers": "4.47.0",
+    "tensorflow": "2.15.0",
+    "numpy": "1.26.4",
+    "robosuite": "1.4.1",
+    "mujoco": "3.2.6",
+    "Pillow": "12.3.0",
+    "timm": "0.9.10"
+  },
+  "cuda": "12.8",
+  "torch": "2.9.1+cu128",
+  "attention_config": "sdpa",
+  "attention_class": "LlamaSdpaAttention",
+  "renderer": {
+    "backend": "glx",
+    "software": "1",
+    "xvfb": true
+  },
+  "cpu_threads": 2,
+  "interop_threads": 28,
+  "cpu_affinity_count": 28,
+  "omp": "2",
+  "gpu_processes_after_load": 1,
+  "gpu_processes_before_load": 0,
+  "workers": 1,
+  "warmups_per_mode": 3,
+  "cases": [
+    [
+      0,
+      41
+    ],
+    [
+      0,
+      42
+    ],
+    [
+      0,
+      44
+    ],
+    [
+      1,
+      44
+    ],
+    [
+      2,
+      41
+    ],
+    [
+      2,
+      48
+    ],
+    [
+      4,
+      42
+    ],
+    [
+      6,
+      41
+    ],
+    [
+      6,
+      48
+    ],
+    [
+      7,
+      43
+    ],
+    [
+      7,
+      48
+    ],
+    [
+      9,
+      44
+    ]
+  ],
+  "dev_tasks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "dev_state": 32,
+  "dev_steps": 20,
+  "start_unix": 1798294296.97357,
+  "load_s": 4.1000808810058516,
+  "ready_unix": 1798294389.2873201,
+  "course_units_per_hour": 3.3,
+  "currency": "NA",
+  "hourly_money_price": "NA",
+  "additional_payment": 0,
+  "end_unix": 1798295939.222502,
+  "gpu_processes_end": 1,
+  "counts": {
+    "probe": 72,
+    "reference": 160,
+    "detail": 960,
+    "control": 320
+  },
+  "steps_sha256": "e8678ea46b343f5eb1ed33fc34db54c77f49b027288a96540f479ac4d263ec82",
+  "session_history": [
+    1798294296.97357
+  ]
+}
