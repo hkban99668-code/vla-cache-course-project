@@ -1,55 +1,55 @@
 {
   "finished": false,
-  "episodes": 179,
-  "paired": 89,
+  "episodes": 186,
+  "paired": 92,
   "v5": {
-    "success": 77,
-    "mean_episode_ms_per_step": 218.54492839726834,
-    "all_steps_mean_ms": 218.63423605930993,
-    "p95_ms": 245.46769727021456,
-    "prefill_ms": 32.610773068622336,
-    "mean_peak_mib": 15190.1118602967,
-    "mean_steps": 123.24719101123596,
-    "visual_skip_pct": 25.18820575383258,
-    "changed_steps": 6975,
-    "steps": 10969
+    "success": 80,
+    "mean_episode_ms_per_step": 218.5391875074203,
+    "all_steps_mean_ms": 218.62895749395688,
+    "p95_ms": 245.4856550320983,
+    "prefill_ms": 32.609832824489494,
+    "mean_peak_mib": 15190.045786981997,
+    "mean_steps": 122.03260869565217,
+    "visual_skip_pct": 25.189206137487126,
+    "changed_steps": 7098,
+    "steps": 11227
   },
   "full": {
-    "success": 79,
-    "mean_episode_ms_per_step": 205.98076910868713,
-    "all_steps_mean_ms": 206.0369254347928,
-    "p95_ms": 230.29209207743406,
-    "prefill_ms": 37.58369991438677,
-    "mean_peak_mib": 15236.665911385182,
-    "mean_steps": 122.47191011235955,
+    "success": 82,
+    "mean_episode_ms_per_step": 206.03551017356554,
+    "all_steps_mean_ms": 206.07265894909338,
+    "p95_ms": 230.3718994371593,
+    "prefill_ms": 37.585094223252455,
+    "mean_peak_mib": 15236.53806470788,
+    "mean_steps": 121.20652173913044,
     "visual_skip_pct": 0.0,
     "changed_steps": 0,
-    "steps": 10900
+    "steps": 11151
   },
-  "full_cmd_matches": 89,
-  "full_outcome_matches": 89,
+  "full_cmd_matches": 92,
+  "full_outcome_matches": 92,
   "vs_full": {
-    "n": 89,
+    "n": 92,
     "wins": 4,
     "losses": 6,
-    "both_success": 73,
+    "both_success": 76,
     "both_fail": 6,
-    "difference_pp": -2.247191011235955
+    "difference_pp": -2.1739130434782608
   },
   "vs_history_v2": {
-    "n": 89,
-    "wins": 6,
+    "n": 92,
+    "wins": 7,
     "losses": 7,
-    "both_success": 71,
+    "both_success": 73,
     "both_fail": 5,
-    "difference_pp": -1.1235955056179776
+    "difference_pp": 0.0
   },
   "vs_history_original": {
-    "n": 89,
+    "n": 92,
     "wins": 6,
     "losses": 4,
-    "both_success": 71,
+    "both_success": 74,
     "both_fail": 8,
-    "difference_pp": 2.247191011235955
+    "difference_pp": 2.1739130434782608
   }
 }
