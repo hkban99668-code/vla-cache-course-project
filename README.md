@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **12 月 26 日收尾 · RyeYen / A10 Agent 请先读 [A10 任务单](results/close1520/A10_FINAL.md)** · [四卡运行进度](results/close1520/) · 4090 端负责 1,520 回合。
+
 > **RyeYen · P1 同批计时已收齐**　[最终 CSV](https://github.com/hkban99668-code/vla-cache-course-project/blob/ab1ededb4a09e0cb2b9e5ff4e7d0c07cfac516d5/results/round2/episodes.csv) 的 timing 含 100 组 off、on、rule，按 task、state 完整配对。请用这批数据替换 60 组的临时分析。rule 相对 on 为 11 胜 9 负、80 平，回合等权平均时延增加 9.59 ms。context7 ASP 属于历史批次，同批 ASP 缺项请保留。见[任务单](./ROUND2_RYEYEN.md)。
 
 > **RyeYen · P1 计时更新**　[固定快照](https://github.com/hkban99668-code/vla-cache-course-project/tree/d76cf82214488c36ca32abc835ef21afea88a392/results/round2/episodes.csv) 已核验 Spatial 同批 off/on 全部 100 对，另有 60 个 rule 回合可按 task、state 配对。请按[任务单](./ROUND2_RYEYEN.md)单列 rule 与 on 的交集，后续以 main 最新完整数据为准。context7 属于早期批次。
