@@ -1,9 +1,10 @@
 {
   "collected": {
+    "goal_dev": 1,
     "spatial_train": 64,
     "spatial_dev": 16
   },
-  "candidates": 7228,
+  "candidates": 7318,
   "early": {
     "n": 16,
     "success": 14,
@@ -16,19 +17,19 @@
     }
   },
   "paired": {
-    "n": 28,
-    "success": 25,
+    "n": 31,
+    "success": 27,
     "comparison": {
-      "n": 21,
-      "v5": 21,
-      "v2": 20,
+      "n": 26,
+      "v5": 25,
+      "v2": 25,
       "wins": 1,
-      "losses": 0
+      "losses": 1
     }
   },
   "control": {
-    "n": 25,
-    "success": 24
+    "n": 27,
+    "success": 26
   },
   "finished": false,
   "failed": [],
@@ -70,7 +71,7 @@
     },
     "goal": {
       "train": 0,
-      "dev": 0
+      "dev": 1
     },
     "object": {
       "train": 0,
