@@ -16,8 +16,8 @@
     }
   },
   "paired": {
-    "n": 6,
-    "success": 6,
+    "n": 10,
+    "success": 10,
     "comparison": {
       "n": 0,
       "v5": 0,
@@ -27,8 +27,8 @@
     }
   },
   "control": {
-    "n": 6,
-    "success": 6
+    "n": 11,
+    "success": 11
   },
   "finished": false,
   "failed": [],
