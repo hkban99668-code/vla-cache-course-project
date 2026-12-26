@@ -1,0 +1,55 @@
+{
+  "finished": false,
+  "episodes": 9,
+  "paired": 4,
+  "v5": {
+    "success": 4,
+    "mean_episode_ms_per_step": 218.9965065289905,
+    "all_steps_mean_ms": 218.52464830970942,
+    "p95_ms": 245.8882862702012,
+    "prefill_ms": 32.74357064040751,
+    "mean_peak_mib": 15191.385375976562,
+    "mean_steps": 96.5,
+    "visual_skip_pct": 24.824819890595272,
+    "changed_steps": 224,
+    "steps": 386
+  },
+  "full": {
+    "success": 4,
+    "mean_episode_ms_per_step": 206.00385114596867,
+    "all_steps_mean_ms": 205.57214050804666,
+    "p95_ms": 229.07260479405522,
+    "prefill_ms": 37.572129021578306,
+    "mean_peak_mib": 15236.66796875,
+    "mean_steps": 96.5,
+    "visual_skip_pct": 0.0,
+    "changed_steps": 0,
+    "steps": 386
+  },
+  "full_cmd_matches": 4,
+  "full_outcome_matches": 4,
+  "vs_full": {
+    "n": 4,
+    "wins": 0,
+    "losses": 0,
+    "both_success": 4,
+    "both_fail": 0,
+    "difference_pp": 0.0
+  },
+  "vs_history_v2": {
+    "n": 4,
+    "wins": 0,
+    "losses": 0,
+    "both_success": 4,
+    "both_fail": 0,
+    "difference_pp": 0.0
+  },
+  "vs_history_original": {
+    "n": 4,
+    "wins": 2,
+    "losses": 0,
+    "both_success": 2,
+    "both_fail": 0,
+    "difference_pp": 50.0
+  }
+}

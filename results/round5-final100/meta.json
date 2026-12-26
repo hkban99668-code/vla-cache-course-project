@@ -1,0 +1,28 @@
+{
+  "adapter_sha": "64ce2c398a9914888f222353c02486028256878f258710d6314a3c93f34f50fd",
+  "api": "060f4bc360026755706b4cff391c5b7ac1ada784b31806af386a004d295aba27",
+  "budget_sha": "6c7d30579e701ba7c594ffa8660e143953c29056962fc63a28e29ac613a205e8",
+  "cap": 220,
+  "config": "a2de1404c39c5608cc11917904ec610bf55a35b670b02db2ad71efb04a80b39e",
+  "cuda": "12.8",
+  "dtype": "bf16",
+  "env_seed": 0,
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "llama": "8ba89a545ade3f3ee3176fea6c68f61ba36fcf988b1a4b3dadd570fc011c3547",
+  "loader": "c331ed64aa1e0634430e7ddeebce4198b36fc36f1d1a0ac27a87a5c476937ce0",
+  "model_sha": "3ce7af34ff3b185a6f24cbdcb37fa676c403a3731451253d986cee20d055fcc9",
+  "repos": "vla-cache a4909880573868dee2769343d52e793c0341678b\nLIBERO spatial 8f1084e3132a39270c3a13ebe37270a43ece2a01\ntransformers-cache 2302fce58afa3a4f8461625b1394f9e9c8a7f1ea\n",
+  "runner": "59f3c3cbc2f4ee398c793db4b3a5235094d56dedb28dafa59db36b6aec5a5fe6",
+  "seed": 7,
+  "sort_seed": 0,
+  "suite": "libero_spatial",
+  "tag": "final100",
+  "torch": "2.9.1+cu128",
+  "wait": 10,
+  "weights": {
+    "model-00001-of-00004.safetensors": 4925122448,
+    "model-00002-of-00004.safetensors": 4947392496,
+    "model-00003-of-00004.safetensors": 4947417456,
+    "model-00004-of-00004.safetensors": 262668432
+  }
+}
